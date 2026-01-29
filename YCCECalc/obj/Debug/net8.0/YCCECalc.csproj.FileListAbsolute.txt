@@ -1,0 +1,11 @@
+D:\devops\YCCECalc\bin\Debug\net8.0\YCCECalc.deps.json
+D:\devops\YCCECalc\bin\Debug\net8.0\YCCECalc.dll
+D:\devops\YCCECalc\bin\Debug\net8.0\YCCECalc.pdb
+D:\devops\YCCECalc\obj\Debug\net8.0\YCCECalc.GeneratedMSBuildEditorConfig.editorconfig
+D:\devops\YCCECalc\obj\Debug\net8.0\YCCECalc.AssemblyInfoInputs.cache
+D:\devops\YCCECalc\obj\Debug\net8.0\YCCECalc.AssemblyInfo.cs
+D:\devops\YCCECalc\obj\Debug\net8.0\YCCECalc.csproj.CoreCompileInputs.cache
+D:\devops\YCCECalc\obj\Debug\net8.0\YCCECalc.dll
+D:\devops\YCCECalc\obj\Debug\net8.0\refint\YCCECalc.dll
+D:\devops\YCCECalc\obj\Debug\net8.0\YCCECalc.pdb
+D:\devops\YCCECalc\obj\Debug\net8.0\ref\YCCECalc.dll
